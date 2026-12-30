@@ -1,6 +1,7 @@
 ### Hi there 👋
-I’m an MSc Artificial Intelligence student at the University of Essex with a foundation in Computer Engineering and threww years’ industry experience in data analytics. I enjoy turning data into practical AI solutions and collaborating across technical and non-technical teams. I’m currently looking for AI/ML roles in the UK. You can reach me at n.mashayekhi456@gmail.com
+I'm an AI Engineer with an MSc in Artificial Intelligence, a background in Computer Engineering and three years' industry experience in data analytics. I enjoy turning data into practical AI solutions and working with both technical and non-technical teams.
 
+I'm currently looking for AI/ML roles in the UK. Get in touch: n.mashayekhi456@gmail.com
 <!--
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ngnma&layout=compact&theme=radical&hide_progress=true)](https://github.com/anuraghazra/github-readme-stats)
 
